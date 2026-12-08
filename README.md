@@ -1,5 +1,7 @@
 # FaceLogin – Face Recognition Login System
 
+**Live demo:** https://face-login-abcs15.vercel.app
+
 Log in with your face. React frontend, FastAPI backend, PostgreSQL database.
 
 ## Features
